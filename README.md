@@ -106,6 +106,8 @@ python -m src.pipeline --raw-dir data/sample --results results_sample
 
 Keluaran utama: `metrics.csv`, `predictions.csv`, `monthly.csv`, `associations.csv`, `errors_by_country.csv`, `run_manifest.json`. Benchmark menghasilkan `benchmark.json`. Serving membuat `data/processed/serving.json` dari hasil prediksi yang disertakan. Notebook `notebooks/demo_dan_eksplorasi.ipynb` menjelaskan hasil tanpa memerlukan Spark untuk membuka tabel; keluaran sel dibersihkan. Untuk notebook, pasang Jupyter secara opsional (`python -m pip install notebook`) atau buka melalui VS Code/Jupyter yang sudah tersedia; ini tidak diperlukan untuk pipeline `.py`.
 
+**Buka di Google Colab:** [demo dan eksplorasi hasil](https://colab.research.google.com/github/10-046-JanaRohman/TugasBesar_Mahadata/blob/main/notebooks/demo_dan_eksplorasi.ipynb). Sel pertama akan mengambil repositori publik secara otomatis sehingga tabel dan gambar pada `results/` tersedia.
+
 ## 7. Hasil Utama
 
 | Model | MAE validasi | MAE uji | RMSE uji | R² uji |
