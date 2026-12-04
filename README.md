@@ -110,6 +110,8 @@ Keluaran utama: `metrics.csv`, `predictions.csv`, `monthly.csv`, `associations.c
 
 **Buka di Google Colab:** [demo dan eksplorasi hasil](https://colab.research.google.com/github/10-046-JanaRohman/TugasBesar_Mahadata/blob/main/notebooks/demo_dan_eksplorasi.ipynb). Sel pertama akan mengambil repositori publik secara otomatis sehingga tabel dan gambar pada `results/` tersedia.
 
+Notebook prototipe Spark MLlib Minggu 10 juga disertakan dan di-commit ke GitHub: [Mahadata_COVID19_Baseline_Spark.ipynb](https://colab.research.google.com/github/10-046-JanaRohman/TugasBesar_Mahadata/blob/main/notebooks/Mahadata_COVID19_Baseline_Spark.ipynb). Notebook ini memerlukan Java/PySpark dan dua CSV di `/content` atau Google Drive. Minggu 11 didokumentasikan sebagai kebutuhan keputusan; tidak ada notebook Colab Minggu 12 terpisah pada berkas kelompok yang tersedia.
+
 ## 7. Hasil Utama
 
 | Model | MAE validasi | MAE uji | RMSE uji | R² uji |
