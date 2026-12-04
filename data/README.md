@@ -22,7 +22,10 @@ dikeluarkan dari sampel model, nilai sumber dipertahankan. Semua window memakai 
 Target rerata tujuh hari masa depan memerlukan tujuh observasi valid.
 
 Replikasi 10 kali hanya dipakai pada benchmark dan diberi kolom replica. Analisis dan ML
-tetap memakai observasi asli. Data WHO dari Minggu 9 tidak digunakan dalam eksperimen final.
+tetap memakai observasi asli. Data WHO dari Minggu 9 dipakai oleh `src/eda_week9.py` sebagai
+pembanding EDA. Salin `WHO-COVID-19-global-data.csv` ke `data/raw/` bila ingin mereproduksi
+ringkasan tersebut. WHO tidak dijoin ke fitur/label model final karena datanya mingguan dan
+rentangnya berbeda; model tetap memakai OWID dan vaksinasi.
 
 `sample/` adalah contoh sintetis dua lokasi selama 2021 sampai 29 Maret 2022. Struktur
 kolom minimal mengikuti yang dibaca pipeline; angka bukan observasi COVID-19 nyata.

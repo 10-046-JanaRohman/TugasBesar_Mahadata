@@ -42,9 +42,9 @@ CSV → validasi dan transformasi Spark SQL → evaluasi Spark MLlib → CSV has
 | `owid-covid-data.csv` | 320.272 | 68 | 87.495.372 byte |
 | `country_vaccinations.csv` | 86.512 | 15 | 17.733.817 byte |
 
-Sumber dan skema: [data/README.md](data/README.md). Data agregat negara, tanpa identitas pasien. Salin **dua snapshot asli** ke `data/raw/`; data mentah tidak dimasukkan ke Git/ZIP. Hash SHA-256 dicatat pada `results/run_manifest.json`. Unduhan terbaru dapat berbeda sehingga tidak menjamin angka identik. `data/sample/` berisi data **sintetis**, untuk memeriksa alur dan bukan sumber hasil penelitian.
+Sumber dan skema: [data/README.md](data/README.md). Data agregat negara, tanpa identitas pasien. Salin **dua snapshot model** ke `data/raw/`; WHO Minggu 9 bersifat opsional untuk EDA. Data mentah tidak dimasukkan ke Git/ZIP. Hash model dicatat pada `results/run_manifest.json`. Unduhan terbaru dapat berbeda sehingga tidak menjamin angka identik. `data/sample/` berisi data **sintetis**, untuk memeriksa alur dan bukan sumber hasil penelitian.
 
-Periode analisis 1 Januari 2021–29 Maret 2022. Kasus negatif/kosong dikeluarkan dari window valid. Cakupan vaksin kosong tidak dianggap nol; nilai terakhir hanya dibawa maju maksimal 28 hari. Nilai cakupan di luar 0–100 tidak dipakai sebagai fitur. Minggu 9 menggunakan analisis WHO; eksperimen final membatasi sumber pada dua CSV di atas. Carry-forward dimulai dari periode Januari 2021; observasi vaksin sebelum periode tersebut tidak dibawa ke awal panel.
+Periode analisis model 1 Januari 2021–29 Maret 2022. Kasus negatif/kosong dikeluarkan dari window valid. Cakupan vaksin kosong tidak dianggap nol; nilai terakhir hanya dibawa maju maksimal 28 hari. Nilai cakupan di luar 0–100 tidak dipakai sebagai fitur. `src/eda_week9.py` mereproduksi pemeriksaan WHO Minggu 9 pada periode 2021–2023, tetapi WHO tidak dijoin ke model. Carry-forward dimulai dari periode Januari 2021; observasi vaksin sebelum periode tersebut tidak dibawa ke awal panel.
 
 ## 5. Lingkungan dan Versi
 
@@ -91,6 +91,8 @@ python -m src.pipeline --raw-dir data/raw
 python -m src.serving
 python -m src.benchmark --raw-dir data/raw
 python -m src.plot_results
+# opsional, jika WHO Minggu 9 sudah disalin ke data/raw
+python -m src.eda_week9 --raw-dir data/raw
 ```
 
 Alternatif Linux: `bash scripts/run_pipeline.sh` lalu `bash scripts/run_eval.sh`.

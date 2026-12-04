@@ -1,0 +1,13 @@
+{
+  "source": "WHO-COVID-19-global-data.csv",
+  "raw_rows": 57840,
+  "period_rows": 37680,
+  "cleaned_rows": 36738,
+  "period_start": "2021-01-01",
+  "period_end": "2023-12-31",
+  "pct_null_cases": 25.772292993630575,
+  "pct_null_deaths": 50.8943736730361,
+  "all_null_entities_removed": 6,
+  "duplicate_country_date_keys": 0,
+  "role": "EDA pembanding; tidak masuk model final"
+}
