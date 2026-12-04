@@ -1,0 +1,41 @@
+[
+  {
+    "cores": 1,
+    "partitions": 2,
+    "replication": 10,
+    "repeats_seconds": [
+      10.746497299987823,
+      11.435115900007077,
+      11.713346799981082
+    ],
+    "median_seconds": 11.435115900007077,
+    "output_groups": 106270,
+    "speedup": 1.0
+  },
+  {
+    "cores": 2,
+    "partitions": 4,
+    "replication": 10,
+    "repeats_seconds": [
+      6.692408400005661,
+      6.635181599995121,
+      6.530523699999321
+    ],
+    "median_seconds": 6.635181599995121,
+    "output_groups": 106270,
+    "speedup": 1.723406620855032
+  },
+  {
+    "cores": 4,
+    "partitions": 8,
+    "replication": 10,
+    "repeats_seconds": [
+      4.907423800003016,
+      4.524385600001551,
+      4.666763300017919
+    ],
+    "median_seconds": 4.666763300017919,
+    "output_groups": 106270,
+    "speedup": 2.4503312392045187
+  }
+]

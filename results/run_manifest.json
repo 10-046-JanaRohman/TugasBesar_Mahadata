@@ -1,0 +1,23 @@
+{
+  "python": "3.12.16",
+  "os": "Windows-11-10.0.26200-SP0",
+  "spark": "3.5.3",
+  "seed": 42,
+  "master": "local[2]",
+  "raw_cases": 320272,
+  "raw_vaccines": 86512,
+  "daily_rows": 109575,
+  "eligible_rows": 68534,
+  "countries": 215,
+  "train": 33641,
+  "validation": 16402,
+  "test": 15777,
+  "target": "mean new cases per million, t+1 through t+7",
+  "selected_model": "LinearRegression",
+  "pearson_coverage_cases": 0.35608641589732765,
+  "elapsed_seconds": 138.09201569997822,
+  "source_sha256": {
+    "owid-covid-data.csv": "ab4beb3f0b863be934e1076c6542805a65cb71a0433463d1aa3b7d46772c90f0",
+    "country_vaccinations.csv": "185129730809f1498cd31f33957d0f34dcb7d8059bf98433691ed728d5a98e54"
+  }
+}
